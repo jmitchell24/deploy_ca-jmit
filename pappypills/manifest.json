@@ -1,0 +1,114 @@
+{
+  "app": "PappyPills",
+  "version": "0.1.0",
+  "date": "2026-12-27",
+  "base_url": "https://jmit.ca/pappypills",
+  "install_command": "irm https://jmit.ca/pappypills/install.ps1 | iex",
+  "requires": "Windows 10 or 11 (64-bit), with Microsoft Edge WebView2 (built in)",
+  "files": [
+    {
+      "kind": "installer",
+      "label": "Installer",
+      "file": "PappyPills_0.1.0_x64-setup.exe",
+      "url": "https://jmit.ca/pappypills/PappyPills_0.1.0_x64-setup.exe",
+      "bytes": 2216606,
+      "sha256": "cc181019f1f67169622b7d1a55c7fc979cda5cbbfb22edf7c4a6239b77a516e7"
+    },
+    {
+      "kind": "portable",
+      "label": "Portable (no install)",
+      "file": "PappyPills_0.1.0_x64-portable.exe",
+      "url": "https://jmit.ca/pappypills/PappyPills_0.1.0_x64-portable.exe",
+      "bytes": 5469696,
+      "sha256": "f44caede2988795c28effa8d066affd2d2f16ccc028adb534ec19ae2e5ba33b5"
+    },
+    {
+      "kind": "script",
+      "label": "PowerShell install script",
+      "file": "install.ps1",
+      "url": "https://jmit.ca/pappypills/install.ps1",
+      "bytes": 2149,
+      "sha256": "76f6d4f200f7ebe137803ac6cfe930b07e1be30fa7fa1a4ca9d9e30995c09ffd"
+    },
+    {
+      "kind": "source",
+      "label": "Source code",
+      "file": "PappyPills-0.1.0-source.zip",
+      "url": "https://jmit.ca/pappypills/PappyPills-0.1.0-source.zip",
+      "bytes": 531559,
+      "sha256": "f555eba29532ff2dc9a13a792a462847f258b9a8531f49fc3b9bf8be82a17b62"
+    }
+  ],
+  "branding": {
+    "logo": {
+      "kind": "image",
+      "label": "Logo",
+      "file": "branding/logo.svg",
+      "url": "https://jmit.ca/pappypills/branding/logo.svg",
+      "bytes": 9714,
+      "sha256": "12109b46ffe1228accb6562caf1e3b45f3f7ef5d51a70a2635144527b0f05673",
+      "alt": "PappyPills logo: a pill bottle"
+    },
+    "icon": [
+      {
+        "kind": "image",
+        "label": "App icon",
+        "file": "branding/app-icon.svg",
+        "url": "https://jmit.ca/pappypills/branding/app-icon.svg",
+        "bytes": 14978,
+        "sha256": "421e6a6548a0499f5f1b42d20f76000178330d72c537bebbb47e39ebd70bf621",
+        "alt": "PappyPills app icon"
+      },
+      {
+        "kind": "image",
+        "label": "App icon (512px)",
+        "file": "branding/app-icon-512.png",
+        "url": "https://jmit.ca/pappypills/branding/app-icon-512.png",
+        "bytes": 16901,
+        "sha256": "eb93066412661ecde317c1b6f057b28d2f9528774d8aeca5d3b2a9f4793a549c",
+        "alt": "PappyPills app icon",
+        "width": 512,
+        "height": 512,
+        "scale": 1
+      }
+    ],
+    "screenshots": [
+      {
+        "kind": "image",
+        "label": "Create your medicine reminders.",
+        "file": "branding/screenshots/1-editor.png",
+        "url": "https://jmit.ca/pappypills/branding/screenshots/1-editor.png",
+        "bytes": 199986,
+        "sha256": "65b8ab61c27d717bb4e45c0650a3054202b598507d1537de8908431b113f863e",
+        "alt": "The PappyPills window: a list of reminders on the left, and the selected one's days, times, picture, sound and message on the right.",
+        "width": 2200,
+        "height": 1440,
+        "scale": 2
+      },
+      {
+        "kind": "image",
+        "label": "Setting a time (dark mode)",
+        "file": "branding/screenshots/2-time-picker.png",
+        "url": "https://jmit.ca/pappypills/branding/screenshots/2-time-picker.png",
+        "bytes": 469461,
+        "sha256": "2480c79eddc733d87a03aed2cd8331bfdcb5e734a262767403b555ffabc6c19b",
+        "alt": "Changing a reminder's time in dark mode: a panel of hour, minute and AM/PM keys over the blurred window.",
+        "width": 2200,
+        "height": 1440,
+        "scale": 2
+      },
+      {
+        "kind": "image",
+        "label": "What a reminder popup looks like.",
+        "file": "branding/screenshots/3-alert.png",
+        "url": "https://jmit.ca/pappypills/branding/screenshots/3-alert.png",
+        "bytes": 77603,
+        "sha256": "11d071c6164da9b2c766ab8cd81da4fdcec97822f913b894c524a120702ff18d",
+        "alt": "A reminder going off: the pill bottle logo, the time, the reminder's name and message, and an \"I took it\" button.",
+        "width": 2560,
+        "height": 1600,
+        "scale": 2
+      }
+    ]
+  }
+}

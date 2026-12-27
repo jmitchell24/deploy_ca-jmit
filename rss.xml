@@ -8,7 +8,19 @@
       <generator>Zola</generator>
       <language>en</language>
       <atom:link href="https://jmit.ca/rss.xml" rel="self" type="application/rss+xml"/>
-      <lastBuildDate>Sun, 02 Aug 2026 00:00:00 +0000</lastBuildDate>
+      <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
+      <item>
+          <title>PappyPills</title>
+          <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+          <author>Unknown</author>
+          <link>https://jmit.ca/pappypills/</link>
+          <guid>https://jmit.ca/pappypills/</guid>
+          <description xml:base="https://jmit.ca/pappypills/">&lt;p&gt;PappyPills is a tool to create reminders for your scheduled medicine. You can set which days you need, and one or more times per day as well.&lt;&#x2F;p&gt;
+&lt;p&gt;PappyPills works in the background on your computer, and will show you a popup message at the correct time as per your created reminders.&lt;&#x2F;p&gt;
+&lt;p&gt;Your reminder popups can be customized using text, pictures, and music.&lt;&#x2F;p&gt;
+&lt;p&gt;PappyPills is free and open source software. Both the software and its source code is available to download on this page.&lt;&#x2F;p&gt;
+</description>
+      </item>
       <item>
           <title>About Me</title>
           <pubDate>Sun, 02 Aug 2026 00:00:00 +0000</pubDate>
