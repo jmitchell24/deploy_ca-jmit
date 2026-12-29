@@ -1,6 +1,6 @@
 {
   "app": "PappyPills",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "build": 6,
   "date": "2026-12-28",
   "base_url": "https://jmit.ca/pappypills",
@@ -10,18 +10,18 @@
     {
       "kind": "installer",
       "label": "Installer",
-      "file": "PappyPills_0.1.0_x64-setup.exe",
-      "url": "https://jmit.ca/pappypills/PappyPills_0.1.0_x64-setup.exe",
-      "bytes": 2216606,
-      "sha256": "cc181019f1f67169622b7d1a55c7fc979cda5cbbfb22edf7c4a6239b77a516e7"
+      "file": "PappyPills_0.2.0_x64-setup.exe",
+      "url": "https://jmit.ca/pappypills/PappyPills_0.2.0_x64-setup.exe",
+      "bytes": 2938583,
+      "sha256": "046997928dea9af3338c0f8b58c5c98e1118a385a09508dd45a5348d6aa17016"
     },
     {
       "kind": "portable",
       "label": "Portable (no install)",
-      "file": "PappyPills_0.1.0_x64-portable.exe",
-      "url": "https://jmit.ca/pappypills/PappyPills_0.1.0_x64-portable.exe",
-      "bytes": 5469696,
-      "sha256": "f44caede2988795c28effa8d066affd2d2f16ccc028adb534ec19ae2e5ba33b5"
+      "file": "PappyPills_0.2.0_x64-portable.exe",
+      "url": "https://jmit.ca/pappypills/PappyPills_0.2.0_x64-portable.exe",
+      "bytes": 7255040,
+      "sha256": "23762679769e4298b6b3668b5740de23c3da215387fe06d9efcd1c82a63a462f"
     },
     {
       "kind": "script",
@@ -29,15 +29,23 @@
       "file": "install.ps1",
       "url": "https://jmit.ca/pappypills/install.ps1",
       "bytes": 4893,
-      "sha256": "620b1229e5acfe864d985cc9f06ed737eeff9974809baf662f89a639886146d9"
+      "sha256": "a737125438b8d58a28b6ef01d75a522b457711aba7cccb68ab832ee9494a63c3"
+    },
+    {
+      "kind": "update",
+      "label": "Update feed (read by the app)",
+      "file": "latest.json",
+      "url": "https://jmit.ca/pappypills/latest.json",
+      "bytes": 687,
+      "sha256": "963a7a9e6019b64085c6b5db2412244bde9d0f5de7a1a2b4a0f8c5063047d2dc"
     },
     {
       "kind": "source",
       "label": "Source code",
-      "file": "PappyPills-0.1.0-source.zip",
-      "url": "https://jmit.ca/pappypills/PappyPills-0.1.0-source.zip",
-      "bytes": 551653,
-      "sha256": "f4fecdab4e05368b088d8daf935eb6f9ec5c9bbb1424ffa9476c3f6925e5bc58"
+      "file": "PappyPills-0.2.0-source.zip",
+      "url": "https://jmit.ca/pappypills/PappyPills-0.2.0-source.zip",
+      "bytes": 571047,
+      "sha256": "74041075e4a9b73fd5533fcf04d25ba0a2349f574b37111558618e2acff1c9e9"
     }
   ],
   "branding": {
@@ -79,8 +87,8 @@
         "label": "Create your medicine reminders.",
         "file": "branding/screenshots/1-editor.png",
         "url": "https://jmit.ca/pappypills/branding/screenshots/1-editor.png",
-        "bytes": 202641,
-        "sha256": "27cd6ded6c2351ad0e9628ed38cdb1bcd93990294ae97611181aa94b5bafde78",
+        "bytes": 202715,
+        "sha256": "c5e1e0e0195a45873b09ac0ddb86be7cea0650429cbefe1e7e2b1f9cd5b518cd",
         "alt": "The PappyPills window: a list of reminders on the left, and the selected one's days, times, picture, sound and message on the right.",
         "width": 2200,
         "height": 1440,
@@ -91,8 +99,8 @@
         "label": "Setting a time (dark mode)",
         "file": "branding/screenshots/2-time-picker.png",
         "url": "https://jmit.ca/pappypills/branding/screenshots/2-time-picker.png",
-        "bytes": 454189,
-        "sha256": "5a66594e644f08fc95d6d3f22d393acbb59a693d769600ebb1e3f365d56b1f91",
+        "bytes": 455237,
+        "sha256": "7d9fc73a4fa9ef4ffe53c071f6a7eb9d329f09c6f461da467ec3ea50234340dd",
         "alt": "Changing a reminder's time in dark mode: a panel of hour, minute and AM/PM keys over the blurred window.",
         "width": 2200,
         "height": 1440,
