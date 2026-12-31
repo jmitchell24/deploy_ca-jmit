@@ -1,8 +1,21 @@
 {
   "app": "PappyPills",
-  "version": "0.2.0",
-  "build": 6,
-  "date": "2026-12-28",
+  "version": "0.3.0",
+  "build": 10,
+  "commit": "dfaf647ab6217983b132bad7003935ab885fe9ca",
+  "notes": [
+    "Nothing gets lost: reminders that came due while the PC was off or asleep are shown when it's back on.",
+    "Several reminders at once are now shown one after the other.",
+    "Snooze a reminder, for 10 minutes up to 2 hours.",
+    "Say \"Missed\" when you didn't take it, with the reason.",
+    "History: a list of what was taken, snoozed and missed, and when.",
+    "The confirm button now says \"Confirm\", or your own words for each reminder.",
+    "Open a reminder's picture full size.",
+    "A reminder with its own music shows the song's title while it plays.",
+    "Deleting a reminder asks first.",
+    "Works better in a small window."
+  ],
+  "date": "2026-12-31",
   "base_url": "https://jmit.ca/pappypills",
   "install_command": "irm https://jmit.ca/pappypills/install.ps1 | iex",
   "requires": "Windows 10 or 11 (64-bit), with Microsoft Edge WebView2 (built in)",
@@ -10,18 +23,18 @@
     {
       "kind": "installer",
       "label": "Installer",
-      "file": "PappyPills_0.2.0_x64-setup.exe",
-      "url": "https://jmit.ca/pappypills/PappyPills_0.2.0_x64-setup.exe",
-      "bytes": 2938583,
-      "sha256": "046997928dea9af3338c0f8b58c5c98e1118a385a09508dd45a5348d6aa17016"
+      "file": "PappyPills_0.3.0_x64-setup.exe",
+      "url": "https://jmit.ca/pappypills/PappyPills_0.3.0_x64-setup.exe",
+      "bytes": 2990106,
+      "sha256": "f94ca79ae746a88e8f7fb605f5f66e2c8b877d3ed4ce4e2d00c3a22560c76b22"
     },
     {
       "kind": "portable",
       "label": "Portable (no install)",
-      "file": "PappyPills_0.2.0_x64-portable.exe",
-      "url": "https://jmit.ca/pappypills/PappyPills_0.2.0_x64-portable.exe",
-      "bytes": 7255040,
-      "sha256": "23762679769e4298b6b3668b5740de23c3da215387fe06d9efcd1c82a63a462f"
+      "file": "PappyPills_0.3.0_x64-portable.exe",
+      "url": "https://jmit.ca/pappypills/PappyPills_0.3.0_x64-portable.exe",
+      "bytes": 7380480,
+      "sha256": "1c3ba96e4adbb7664ee43426f6bf16e1392f73e39d460be87fc76485fbbd3898"
     },
     {
       "kind": "script",
@@ -29,23 +42,23 @@
       "file": "install.ps1",
       "url": "https://jmit.ca/pappypills/install.ps1",
       "bytes": 4893,
-      "sha256": "a737125438b8d58a28b6ef01d75a522b457711aba7cccb68ab832ee9494a63c3"
+      "sha256": "38b9d5e033b44ea5ae5a5cec0f8ffb55c33fdb09632aae2be9e3dbb6a0a70601"
     },
     {
       "kind": "update",
       "label": "Update feed (read by the app)",
       "file": "latest.json",
       "url": "https://jmit.ca/pappypills/latest.json",
-      "bytes": 687,
-      "sha256": "963a7a9e6019b64085c6b5db2412244bde9d0f5de7a1a2b4a0f8c5063047d2dc"
+      "bytes": 1326,
+      "sha256": "168ec4f40794627abc7fbe21892e848c66ee29a51562dab580c1b4084ce1b94e"
     },
     {
       "kind": "source",
       "label": "Source code",
-      "file": "PappyPills-0.2.0-source.zip",
-      "url": "https://jmit.ca/pappypills/PappyPills-0.2.0-source.zip",
-      "bytes": 571047,
-      "sha256": "74041075e4a9b73fd5533fcf04d25ba0a2349f574b37111558618e2acff1c9e9"
+      "file": "PappyPills-0.3.0-source.zip",
+      "url": "https://jmit.ca/pappypills/PappyPills-0.3.0-source.zip",
+      "bytes": 664219,
+      "sha256": "2cb9eede60fd62d5b7cf367195b0326df24a1b29e8c11a8ebf938179d35f5551"
     }
   ],
   "branding": {
@@ -87,9 +100,9 @@
         "label": "Create your medicine reminders.",
         "file": "branding/screenshots/1-editor.png",
         "url": "https://jmit.ca/pappypills/branding/screenshots/1-editor.png",
-        "bytes": 202715,
-        "sha256": "c5e1e0e0195a45873b09ac0ddb86be7cea0650429cbefe1e7e2b1f9cd5b518cd",
-        "alt": "The PappyPills window: a list of reminders on the left, and the selected one's days, times, picture, sound and message on the right.",
+        "bytes": 228332,
+        "sha256": "fde9b037a5b62dbf82a5ac3bdea2c22dd0e8680d83c631160d1494172595b56e",
+        "alt": "The PappyPills window: a list of reminders on the left, and the selected one's message, picture, sound, start date and times on the right.",
         "width": 2200,
         "height": 1440,
         "scale": 2
@@ -99,8 +112,8 @@
         "label": "Setting a time (dark mode)",
         "file": "branding/screenshots/2-time-picker.png",
         "url": "https://jmit.ca/pappypills/branding/screenshots/2-time-picker.png",
-        "bytes": 455237,
-        "sha256": "7d9fc73a4fa9ef4ffe53c071f6a7eb9d329f09c6f461da467ec3ea50234340dd",
+        "bytes": 481424,
+        "sha256": "aad110452a5517966b0dabca412fe5ec8e9a9ba7993aa5cf8e168bf11a23a675",
         "alt": "Changing a reminder's time in dark mode: a panel of hour, minute and AM/PM keys over the blurred window.",
         "width": 2200,
         "height": 1440,
@@ -111,9 +124,9 @@
         "label": "What a reminder popup looks like.",
         "file": "branding/screenshots/3-alert.png",
         "url": "https://jmit.ca/pappypills/branding/screenshots/3-alert.png",
-        "bytes": 77506,
-        "sha256": "416507b97e44bbb8ec6b11a8cb03cb4d4d7b4735dacf4d0942b8c3f08dfdb838",
-        "alt": "A reminder going off: the pill bottle logo, the time, the reminder's name and message, and an \"I took it\" button.",
+        "bytes": 96101,
+        "sha256": "4395f5943addb867bc4ad76ef966c563e518f5a9b809c8f62532c6a274d72fa5",
+        "alt": "A reminder going off: the pill bottle logo, the time, the reminder's name and message, and buttons to snooze it, confirm it, or say it was missed.",
         "width": 2560,
         "height": 1600,
         "scale": 2

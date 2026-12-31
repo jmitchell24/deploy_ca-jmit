@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
-  "notes": "My first version bump!",
-  "pub_date": "2026-12-29T02:05:11Z",
+  "version": "0.3.0",
+  "notes": "\u2022 Nothing gets lost: reminders that came due while the PC was off or asleep are shown when it's back on.\n\u2022 Several reminders at once are now shown one after the other.\n\u2022 Snooze a reminder, for 10 minutes up to 2 hours.\n\u2022 Say \"Missed\" when you didn't take it, with the reason.\n\u2022 History: a list of what was taken, snoozed and missed, and when.\n\u2022 The confirm button now says \"Confirm\", or your own words for each reminder.\n\u2022 Open a reminder's picture full size.\n\u2022 A reminder with its own music shows the song's title while it plays.\n\u2022 Deleting a reminder asks first.\n\u2022 Works better in a small window.",
+  "pub_date": "2026-12-31T07:28:39Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://jmit.ca/pappypills/PappyPills_0.2.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeHZBTVhiR3h4MXgvOE1ENHFRbzA2NHlEcSs5ZTZKa0VSakNTNnZPd3hzVk1yMExKWERYd2dWS1dWdkJUWHNhM2dpdEtTakt0b3NnaVVSY2RQVFlmY21zQnhuY2VMc0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA5OTAyCWZpbGU6UGFwcHlQaWxsc18wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKZHMzczFiVm1CK1JOZzhpWXdNQURseUU3MVZpTnQwRG44V2pDU1M4eUNyZ0JiUS9GdFhPMlBDNG16ZUNzSDY4a2d2NlFTdUNqcEFjQjRhSTdkMVFqRHc9PQo="
+      "url": "https://jmit.ca/pappypills/PappyPills_0.3.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeHZBTVhiR3h4MTVxYlRqQjYxV29WZ1FSdlN6ZHhyNVF1NEU1V3JiN1dOT0k1UTduVkVpQ0l0Nnh0OFEyZHBUcm02ZDhVeTdNMzhFdXR5ZnRCQS9OT1lsVmxNTkJBM2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAyMTA5CWZpbGU6UGFwcHlQaWxsc18wLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjAKNStFbzNoeTBaR2puVFY4MjlqY3ZBWlB2Y1VDM3NHN1gycEJuV2lWZVhyQmZoR2tQK0luN1F1LzZQQmRwNWRkT3R6T3dWMm1nVDh3WDNMQzdqM2dzQ0E9PQo="
     }
   }
 }

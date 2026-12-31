@@ -2,7 +2,7 @@
 #
 #   irm https://jmit.ca/pappypills/install.ps1 | iex
 #
-# It downloads the PappyPills 0.2.0 installer, checks it's the exact
+# It downloads the PappyPills 0.3.0 installer, checks it's the exact
 # file that was published (its SHA-256), removes any copy already installed
 # (this one or an older one, also under the app's earlier names), installs
 # it for this Windows user (no admin rights needed), and starts it.
@@ -18,9 +18,9 @@
   $ErrorActionPreference = 'Stop'
   $ProgressPreference = 'SilentlyContinue' # the progress bar slows downloads a lot
 
-  $version = '0.2.0'
-  $url     = 'https://jmit.ca/pappypills/PappyPills_0.2.0_x64-setup.exe'
-  $sha256  = '046997928DEA9AF3338C0F8B58C5C98E1118A385A09508DD45A5348D6AA17016'
+  $version = '0.3.0'
+  $url     = 'https://jmit.ca/pappypills/PappyPills_0.3.0_x64-setup.exe'
+  $sha256  = 'F94CA79AE746A88E8F7FB605F5F66E2C8B877D3ED4CE4E2D00C3A22560C76B22'
   $setup   = Join-Path $env:TEMP "PappyPills-$version-setup.exe"
 
   Write-Host "Downloading PappyPills $version..."
