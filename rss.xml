@@ -15,9 +15,14 @@
           <author>Unknown</author>
           <link>https://jmit.ca/pappypills/</link>
           <guid>https://jmit.ca/pappypills/</guid>
-          <description xml:base="https://jmit.ca/pappypills/">&lt;p&gt;PappyPills is a tool to create reminders for your scheduled medicine. You can set which days you need, and one or more times per day as well.&lt;&#x2F;p&gt;
-&lt;p&gt;PappyPills works in the background on your computer, and will show you a popup message at the correct time as per your created reminders.&lt;&#x2F;p&gt;
-&lt;p&gt;Your reminder popups can be customized using text, pictures, and music.&lt;&#x2F;p&gt;
+          <description xml:base="https://jmit.ca/pappypills/">&lt;p&gt;PappyPills is a little app that lets you create reminders to take your scheduled medicine.&lt;&#x2F;p&gt;
+&lt;p&gt;You have lots of options to customize your reminders including:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;An image to display&lt;&#x2F;li&gt;
+&lt;li&gt;A music track to play&lt;&#x2F;li&gt;
+&lt;li&gt;A custom message&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;PappyPills works in the background on your computer, and will show you a popup message at the correct day and time based on the settings of each of your reminders.&lt;&#x2F;p&gt;
 &lt;p&gt;PappyPills is free and open source software. Both the software and its source code is available to download on this page.&lt;&#x2F;p&gt;
 </description>
       </item>
